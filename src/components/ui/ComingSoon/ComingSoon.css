@@ -1,0 +1,33 @@
+.coming-soon {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.coming-soon__title {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #003b3f;
+}
+
+.coming-soon__text {
+  color: #4f4f4f;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.coming-soon__label {
+  display: block;
+  text-align: left;
+  max-width: 420px;
+  margin: 0 auto 8px;
+  font-weight: 500;
+}
+
+.coming-soon__input {
+  width: 100%;
+  max-width: 420px;
+  padding: 14px 16px;
+  border-radius: 999px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 32px;
+}

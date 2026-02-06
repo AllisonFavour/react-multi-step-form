@@ -1,0 +1,24 @@
+.recipient-bank .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.recipient-bank label {
+    font-size: 14px;
+    color: #828282;
+}
+
+.recipient-bank input {
+    padding: 18px 20px;
+    border-radius: 24px;
+    border: 1px solid #e0e0e0;
+    font-size: 16px;
+    outline: none;
+}
+
+.recipient-bank input:disabled {
+    background-color: #f6f6f6;
+    color: #999;
+}

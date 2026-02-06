@@ -1,0 +1,68 @@
+.currency-select {
+  position: relative;
+}
+
+.currency-select__trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.currency-select__icon {
+  width: 18px;
+  height: 18px;
+}
+
+.currency-select__chevron {
+  margin-left: 4px;
+}
+
+.currency-select__dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  width: 260px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 12px;
+  z-index: 50;
+}
+
+.currency-select__search input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+}
+
+.currency-select__list {
+  margin-top: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.currency-select__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.currency-select__item:hover {
+  background: #f3f4f6;
+}
+
+.currency-select__item img {
+  width: 24px;
+  height: 24px;
+}

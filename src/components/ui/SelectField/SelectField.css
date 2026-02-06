@@ -1,0 +1,52 @@
+.select-field {
+    border-radius: 30px;
+    margin-block-end: 20px;
+}
+
+.select-field__label {
+    display: block;
+    margin-block-end: 12px;
+}
+
+.select-field__wrapper {
+    position: relative;
+}
+
+.select-field__select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    color: #013941;
+    width: 100%;
+    border: none;
+    outline: 1px solid #E0E0E0;
+    border-radius: 30px;
+    padding: 24px;
+    font-size: 16px;
+}
+
+.select-field__wrapper img {
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    width: 14px;
+    height: 14px;
+    color: red;
+}
+
+
+/* MEDIA QUERY FOR MOBILE */
+@media (max-width: 480px) {
+    .select-field__select {
+        padding: 16px;
+        font-size: 14px;
+        border-radius: 20px;
+    }
+
+    .select-field__wrapper img {
+        right: 16px;
+    }
+}

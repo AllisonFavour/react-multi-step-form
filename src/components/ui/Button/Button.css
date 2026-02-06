@@ -1,0 +1,17 @@
+.primary-button {
+    width: 100%;
+    background-color: #013941;
+    color: #E6FBF2;
+    padding: 20px 40px;
+    cursor: pointer;
+    border-radius: 30px;
+    margin-top: 24px;
+}
+
+/* MEDIA QUERY FOR MOBILE */
+@media (max-width: 480px) {
+    .primary-button {
+        padding: 16px 24px;
+        font-size: 15px;
+    }
+}

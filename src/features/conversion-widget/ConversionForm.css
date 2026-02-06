@@ -1,0 +1,65 @@
+.conversion-form__card {
+    margin-top: 40px;
+}
+
+form {
+    width: 100%;
+    max-width: 420px;
+}
+
+.conversion-form__content {
+    margin-top: 32px;
+    animation: tabFadeIn 500ms cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+@keyframes tabFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MEDIA QUERY FOR MOBILE */
+@media (max-width: 480px) {
+    .conversion-form__content {
+        margin-top: 24px;
+        padding-inline: 4px;
+        animation-duration: 400ms;
+    }
+}
+
+
+/* STYLES FOR PROCESSING COMPONENT */
+.processing-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 0;
+    grid-area: 16px;
+}
+
+.processing-step p {
+    color: #828282;
+    font-size: 14px;
+}
+
+.spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid #e0e0e0;
+    border-top-color: #013941;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

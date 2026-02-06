@@ -1,0 +1,14 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px 12px;
+}
+
+/* MEDIA QUERY FOR MOBILE */
+@media (max-width: 480px) {
+  .page {
+    padding: 32px 16px;
+  }
+}

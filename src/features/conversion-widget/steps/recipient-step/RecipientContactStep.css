@@ -1,0 +1,32 @@
+.recipient-contact .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.recipient-contact label {
+    font-size: 14px;
+    color: #828282;
+}
+
+.recipient-contact input {
+    padding: 18px 20px;
+    border-radius: 24px;
+    border: 1px solid #e0e0e0;
+    font-size: 16px;
+}
+
+.phone-row {
+    display: flex;
+    gap: 12px;
+}
+
+.country-code {
+    width: 80px;
+    text-align: center;
+}
+
+.phone-input {
+    flex: 1;
+}

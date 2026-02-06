@@ -1,0 +1,26 @@
+.form-step__header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    margin-block-end: 24px;
+}
+
+.back-button {
+    border: none;
+    background: transparent;
+}
+.back-button img {
+    cursor: pointer;
+}
+
+.form-step__header h2 {
+    grid-column: 2;
+    justify-self: center;
+    margin: 0;
+    font-size: 20px;
+    color: #013941;
+}
+
+.back-placeholder {
+    width: 1.5rem;
+}

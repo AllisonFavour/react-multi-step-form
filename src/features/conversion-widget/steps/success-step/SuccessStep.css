@@ -1,0 +1,69 @@
+.success-step {
+    text-align: center;
+    padding: 24px 12px;
+}
+
+.success-brand img {
+    margin-bottom: 32px;
+}
+
+.success-icon img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 16px;
+}
+
+.success-step h2 {
+    color: #000E10;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.success-step p {
+    color: #4F4F4F;
+    font-size: 20px;
+    margin-bottom: 32px;
+}
+
+.success-transaction {
+    background-color: #F7F7F7;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 42px;
+}
+
+.success-transaction span {
+    color: #4F4F4F;
+    font-size: 14px;
+}
+
+.success-transaction__value {
+    display: flex;
+    align-items: center;
+}
+
+.success-transaction__value strong {
+    color: #013941;
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.success-transaction__value img {
+    width: 20px;
+    height: 20px;
+    margin-inline-start: 8px;
+    cursor: pointer;
+}
+
+.home-btn {
+    border: none;
+    background: none;
+    color: #013941;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}

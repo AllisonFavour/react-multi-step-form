@@ -1,0 +1,65 @@
+.amount-field {
+    border: 1px solid #E0E0E0;
+    border-radius: 30px;
+    padding: 24px;
+    margin-block-end: 20px;
+}
+
+.amount-field__label {
+    color: #828282;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.amount-field__control {
+    display: flex;
+    justify-content: space-between;
+    margin-block-start: 12px;
+}
+
+.amount-field__input {
+    appearance: none;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    color: #000E10;
+
+}
+.amount-field__input::placeholder {
+    color: #000E10;
+}
+
+/* to remove the increment and decrement icon in input type number */
+/* Chrome, Edge, Safari */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* MEDIA QUERY FOR MOBILE */
+@media (max-width: 480px) {
+    .amount-field {
+        padding: 16px;
+        border-radius: 20px;
+    }
+
+    .amount-field__label {
+        font-size: 14px;
+    }
+
+    .amount-field__control {
+        gap: 12px;
+    }
+
+    .amount-field__input {
+        font-size: 14px;
+        width: 100%;
+    }
+}
